@@ -6,11 +6,11 @@ This model is an adapted version of the following research work:
 
 
 
-This model has been used in https://github.com/digitwins/knowledge-equivalence-DT to serve as the simulation model of a Digital Twin.
+This model has been used in https://github.com/asia-lab-sustech/knowledge-equivalence-DT to serve as the simulation model of a Digital Twin.
 
 The model is written with Repast Symphony (https://repast.github.io/), a well-known simulation platform for the modelling and simulation of multi-agent systems.
 
 This repository provides two model builders. 
 - `BasicBuilder` initialises the model with parameters specified in `mobileCameras.rs/parameters.xml`.
 - `TraceBasedBuilder` parses an external traces file to initialise the initial state of the simulation. 
-Examples of traces files can be found here: https://github.com/digitwins/knowledge-equivalence-DT/tree/main/src/simulator/traces_real
+Examples of traces files can be found here: https://github.com/asia-lab-sustech/knowledge-equivalence-DT/tree/main/src/simulator/traces_real
